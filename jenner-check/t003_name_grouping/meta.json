@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_name_grouping",
+  "source_file": "Homework S3 Zhaksybek D.sas",
+  "source_blob_sha": "ec0bc65ac212787432039b72a7b490ee838b0bd9",
+  "source_commit": "74f5125b4e388ada9f87ac5e3b39a0334c85e555",
+  "notes": "Question 29: RENAME, _N_ ranking, SET concatenation and BY-interleave across five country datasets; Ch6 libname pointed at WORK with small mock datasets."
+}

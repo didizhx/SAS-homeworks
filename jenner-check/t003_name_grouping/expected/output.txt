@@ -1,0 +1,40 @@
+                                                   The Jenner System             05:46 Thursday, December 10, 2026     1
+
+                               Obs    Name      rank    Country      Girl      Boy
+
+                                 1    Jack        1     Australia
+                                 2    Oliver      2     Australia
+                                 3    Chloe       3     Australia
+                                 4                1     Russia       Sofia     Alexander
+                                 5                2     Russia       Anna      Maxim
+                                 6                3     Russia       Maria     Ivan
+                                 7                1     India        Aadhya    Aarav
+                                 8                2     India        Diya      Vihaan
+                                 9                3     India        Anaya     Arjun
+                                10                1     Brazil       Maria     Miguel
+                                11                2     Brazil       Ana       Arthur
+                                12                3     Brazil       Julia     Heitor
+                                13                1     France       Lea       Gabriel
+                                14                2     France       Emma      Raphael
+                                15                3     France       Chloe     Louis
+
+                                                   The Jenner System             05:46 Thursday, December 10, 2026     2
+
+                               Obs    Name      rank    Country      Girl      Boy
+
+                                 1    Jack        1     Australia
+                                 2                1     Russia       Sofia     Alexander
+                                 3                1     India        Aadhya    Aarav
+                                 4                1     Brazil       Maria     Miguel
+                                 5                1     France       Lea       Gabriel
+                                 6    Oliver      2     Australia
+                                 7                2     Russia       Anna      Maxim
+                                 8                2     India        Diya      Vihaan
+                                 9                2     Brazil       Ana       Arthur
+                                10                2     France       Emma      Raphael
+                                11    Chloe       3     Australia
+                                12                3     Russia       Maria     Ivan
+                                13                3     India        Anaya     Arjun
+                                14                3     Brazil       Julia     Heitor
+                                15                3     France       Chloe     Louis
+

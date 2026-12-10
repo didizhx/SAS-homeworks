@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_songs_per_band",
+  "source_file": "Homework S3 Zhaksybek D.sas",
+  "source_blob_sha": "ec0bc65ac212787432039b72a7b490ee838b0bd9",
+  "source_commit": "74f5125b4e388ada9f87ac5e3b39a0334c85e555",
+  "notes": "Question 34: FIRST.band counting, PROC MEANS median by genre, MERGE; Ch6 libname pointed at WORK with 8 mock songs."
+}

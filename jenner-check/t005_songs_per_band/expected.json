@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-10T05:46:46.362506Z",
+  "_captured_run_id": "r_0c3edebddad7434e9e4662206f991720",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BANDS_SORTED has 8 observations and 4 variables.",
+    "NOTE: The data set WORK.SONGSPERBAND has 8 observations and 5 variables.",
+    "NOTE: The data set WORK.GENRE_SORTED has 8 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

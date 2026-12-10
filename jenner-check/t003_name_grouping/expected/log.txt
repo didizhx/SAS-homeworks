@@ -1,0 +1,179 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* the course's Ch6 library is not available here: point it at WORK and build small stand-ins */
+5          libname Ch6 "%sysfunc(pathname(work))";
+NOTE: Library CH6 assigned path=/tmp/work/r_e36568e580784cc9850e0f33d48cdd33/work/e898f0d5-fba3-48d3-9c8a-31de4c9047b7.
+6          data ch6.australia; input Name :$10.; datalines;
+10         ;
+
+NOTE: The data set CH6.AUSTRALIA has 3 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+11         data ch6.brazil; input Menina :$10. Menino :$10.; datalines;
+15         ;
+
+NOTE: The data set CH6.BRAZIL has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         data ch6.france; input Fille :$10. Garcon :$10.; datalines;
+20         ;
+
+NOTE: The data set CH6.FRANCE has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21         data ch6.india; input Laraki :$10. Laraka :$10.; datalines;
+25         ;
+
+NOTE: The data set CH6.INDIA has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26         data ch6.russia; input Devushka :$10. Malchik :$10.; datalines;
+30         ;
+31         run;
+
+NOTE: The data set CH6.RUSSIA has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         *Question 29;
+34         *Countries data;
+35         DATA australia;
+36         SET ch6.australia;
+37         rank = _N_;
+38         Country = 'Australia';
+39         RUN;
+
+NOTE: There were 3 observations read from the data set CH6.AUSTRALIA.
+NOTE: The data set WORK.AUSTRALIA has 3 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+40
+41         DATA brazil;
+42         SET ch6.brazil;
+43         rank = _N_;
+44         Rename Menina = Girl Menino = Boy;
+45         Country = 'Brazil';
+46         RUN;
+
+NOTE: There were 3 observations read from the data set CH6.BRAZIL.
+NOTE: The data set WORK.BRAZIL has 3 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47         DATA france;
+48         SET ch6.france;
+49         rank = _N_;
+50         Rename Fille = Girl Garcon = Boy;
+51         Country = 'France';
+52         RUN;
+
+NOTE: There were 3 observations read from the data set CH6.FRANCE.
+NOTE: The data set WORK.FRANCE has 3 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53         DATA india;
+54         SET ch6.india;
+55         rank = _N_;
+56         Rename Laraki = Girl Laraka = Boy;
+57         Country = 'India';
+58         RUN;
+
+NOTE: There were 3 observations read from the data set CH6.INDIA.
+NOTE: The data set WORK.INDIA has 3 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+59
+60         DATA russia;
+61         SET ch6.russia;
+62         rank = _N_;
+63         Rename Devushka = Girl Malchik = Boy;
+64         Country = 'Russia';
+65         RUN;
+
+NOTE: There were 3 observations read from the data set CH6.RUSSIA.
+NOTE: The data set WORK.RUSSIA has 3 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+66
+67         *Grouping;
+68         DATA groupcountry;
+69         SET australia russia india brazil france;
+70         RUN;
+
+NOTE: There were 3 observations read from the data set WORK.AUSTRALIA.
+NOTE: There were 3 observations read from the data set WORK.RUSSIA.
+NOTE: There were 3 observations read from the data set WORK.INDIA.
+NOTE: There were 3 observations read from the data set WORK.BRAZIL.
+NOTE: There were 3 observations read from the data set WORK.FRANCE.
+NOTE: The data set WORK.GROUPCOUNTRY has 15 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+71         PROC PRINT DATA = groupcountry;
+72         RUN;
+
+NOTE: There were 15 observations read from the data set WORK.GROUPCOUNTRY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+73
+74         *Grouping by rank;
+75         DATA groupinterleav;
+76         SET australia russia india brazil france;
+77         BY rank;
+78         PROC PRINT DATA = groupinterleav;
+
+NOTE: There were 3 observations read from the data set WORK.AUSTRALIA.
+NOTE: There were 3 observations read from the data set WORK.RUSSIA.
+NOTE: There were 3 observations read from the data set WORK.INDIA.
+NOTE: There were 3 observations read from the data set WORK.BRAZIL.
+NOTE: There were 3 observations read from the data set WORK.FRANCE.
+NOTE: The data set WORK.GROUPINTERLEAV has 15 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+79         RUN;
+
+NOTE: There were 15 observations read from the data set WORK.GROUPINTERLEAV.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

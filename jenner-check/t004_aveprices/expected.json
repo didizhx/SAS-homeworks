@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-10T05:46:46.361855Z",
+  "_captured_run_id": "r_3c2aafb4b5824930a27303849a4a30bc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.AVEPRICES_SORTED has 18 observations and 4 variables.",
+    "NOTE: The data set WORK.AVEPRICES_MEANS has 6 observations and 3 variables.",
+    "NOTE: The data set WORK.AVEPRICES_TRANSPOSE has 6 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

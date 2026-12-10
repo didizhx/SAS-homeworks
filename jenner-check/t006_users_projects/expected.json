@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-10T05:46:46.363140Z",
+  "_captured_run_id": "r_6fd23aaffdc648a4aab6f45b6fcb23f3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.USERS_SORTED has 4 observations and 2 variables.",
+    "NOTE: The data set WORK.PROJECTS_SORTED has 5 observations and 3 variables.",
+    "NOTE: The data set WORK.USERS_PROJECTS has 6 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
