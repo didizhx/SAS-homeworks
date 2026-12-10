@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-10T05:46:46.360478Z",
+  "_captured_run_id": "r_de83d56c1f2e4bdebda834d40800e9dc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.AKC has 6 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,73 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname Ch6 "%sysfunc(pathname(work))";
+NOTE: Library CH6 assigned path=/tmp/work/r_6fd23aaffdc648a4aab6f45b6fcb23f3/work/18b012e5-b9de-4d2b-ac4d-37fdbbd41ea2.
+5          data ch6.users; input userid name :$8.; datalines;
+11         ;
+
+NOTE: The data set CH6.USERS has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12         data ch6.projects; input userid projectid enddate :date9.; format enddate date9.; datalines;
+18         ;
+19         run;
+
+NOTE: The data set CH6.PROJECTS has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         *Question 33;
+22         proc sort data = ch6.users out = users_sorted nodup;
+23         by userid;
+24         run;
+NOTE: There were 5 observations read from the data set CH6.USERS.
+NOTE: 1 duplicate observations were deleted.
+NOTE: The data set WORK.USERS_SORTED has 4 observations and 2 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25
+26         proc sort data = ch6.projects out = projects_sorted nodup;
+27         by userid;
+28         run;
+NOTE: There were 5 observations read from the data set CH6.PROJECTS.
+NOTE: 0 duplicate observations were deleted.
+NOTE: The data set WORK.PROJECTS_SORTED has 5 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         data users_projects complete incompleted none;
+31         merge users_sorted projects_sorted;
+32         by userid;
+33         if first.userid then total = 0;
+34         if enddate <> . then total + 1;
+35         if enddate <> . then output complete;
+36         if enddate = . then output incompleted;
+37         if projectid = . then output none;
+38         output users_projects;
+39         run;
+
+NOTE: There were 4 observations read from the data set WORK.USERS_SORTED.
+NOTE: There were 5 observations read from the data set WORK.PROJECTS_SORTED.
+NOTE: The data set WORK.USERS_PROJECTS has 6 observations and 5 variables.
+NOTE: The data set WORK.COMPLETE has 3 observations and 5 variables.
+NOTE: The data set WORK.INCOMPLETED has 3 observations and 5 variables.
+NOTE: The data set WORK.NONE has 1 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-10T05:46:46.361155Z",
+  "_captured_run_id": "r_e36568e580784cc9850e0f33d48cdd33",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.AUSTRALIA has 3 observations and 3 variables.",
+    "NOTE: The data set WORK.BRAZIL has 3 observations and 4 variables.",
+    "NOTE: The data set WORK.FRANCE has 3 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

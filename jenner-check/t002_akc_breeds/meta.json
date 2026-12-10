@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_akc_breeds",
+  "source_file": "Homework S1 Zhaksybek D.sas",
+  "source_blob_sha": "f6e08b93a1bf04c9931ca4ac2543adc83a8f0a98",
+  "source_commit": "74f5125b4e388ada9f87ac5e3b39a0334c85e555",
+  "notes": "Question 44: list INPUT with & modifier and MISSOVER; infile path replaced by inline datalines with 6 mock rows."
+}

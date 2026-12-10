@@ -1,0 +1,12 @@
+                                                   The Jenner System             05:46 Thursday, December 10, 2026     1
+
+                                                      Ranking    Ranking    Ranking    Ranking
+                         Obs    Breed                    Y1         Y2         Y3         Y4
+
+                          1     Labrador Retriever       1          1          1          1
+                          2     German Shepherd          2          2          2          2
+                          3     Golden Retriever         3          3          4          3
+                          4     Beagle                   4          5          5          4
+                          5     Bulldog                  5          4          3          5
+                          6     Poodle                   6          7          8          .
+

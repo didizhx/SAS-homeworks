@@ -1,0 +1,16 @@
+                                                   The Jenner System             05:46 Thursday, December 10, 2026     1
+
+                                                          Cancer      Incidence
+                                        Obs    Ranking    Site           Rate
+
+                                          1        1      Breast        124.3
+                                          2        2      Prostate      119.8
+                                          3        3      Lung           54.2
+                                          4        4      Colorect       46.7
+                                          5        5      Bladder        21.4
+                                          6        6      Melanoma       19.8
+                                          7        7      Lymphoma       19.1
+                                          8        8      Kidney         15.9
+                                          9        9      Uterus         14.2
+                                         10       10      Pancreas       12.4
+
